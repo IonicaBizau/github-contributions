@@ -75,6 +75,10 @@ docker run --rm -it -p 127.0.0.1:9000:9000 --name=github-contributions-server gi
 
 
 Open `http://localhost:9000/` in your browser.
+## :memo: Documentation
+
+For the full API reference, see the [DOCUMENTATION.md][docs] file.
+
 ## :question: Get Help
 
 There are a few ways to get help:
