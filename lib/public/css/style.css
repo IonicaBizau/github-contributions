@@ -15,6 +15,20 @@ textarea {
 }
 
 .active { fill: #27ae60 !important; }
+.active[data-level="1"] { fill: #a9dfbf !important; }
+.active[data-level="2"] { fill: #58d68d !important; }
+.active[data-level="3"] { fill: #27ae60 !important; }
+.active[data-level="4"] { fill: #196f3d !important; }
+
+.levels select {
+    width: auto;
+    display: inline-block;
+}
+
+.levels-legend {
+    vertical-align: middle;
+    margin: 0 8px;
+}
 .day { fill: #ecf0f1; }
 .today {
     fill: #bdc3c7;

@@ -505,6 +505,27 @@
                                 Activate smooth painting mode by holding down <kbd>Shift</kbd>.<br>
                                 Activate smooth erasure mode by holding down <kbd>Ctrl</kbd>.
                             </p>
+                            <p class="text-center levels">
+                                <label>
+                                    Intensity:
+                                    <select class="level form-elm">
+                                        <option value="1">1 (lightest)</option>
+                                        <option value="2">2</option>
+                                        <option value="3">3</option>
+                                        <option value="4" selected>4 (darkest)</option>
+                                    </select>
+                                </label>
+                                <svg width="63" height="11" class="levels-legend">
+                                    <rect class="legend-day active" data-level="1" width="11" height="11" x="0"></rect>
+                                    <rect class="legend-day active" data-level="2" width="11" height="11" x="13"></rect>
+                                    <rect class="legend-day active" data-level="3" width="11" height="11" x="26"></rect>
+                                    <rect class="legend-day active" data-level="4" width="11" height="11" x="39"></rect>
+                                </svg>
+                                <button class="btn bg-white btn-random">
+                                    <span class="octicon octicon-zap"></span>
+                                    Random contributions
+                                </button>
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -550,6 +571,12 @@
                                 <li>
                                     <code>commitsPerDay</code>: a number.
                                 </li>
+                                <li>
+                                    Optionally, each point can have a <code>level</code> (<code>1</code>-<code>4</code>),
+                                    making the number of commits on that day proportional to <code>commitsPerDay</code>
+                                    (<code>4</code> means <code>commitsPerDay</code> commits), or a <code>commits</code> field
+                                    containing the exact number of commits for that day.
+                                </li>
                             </ul>
                             Or, use the buttons below to generate the data.
                         </p>
@@ -574,6 +601,8 @@
                     <p>Click the day elements you want to have contributions. They will become green. If you want to activate smooth drawing, press
                         <kbd>Shift</kbd> and hover the day elements. To clear them, click them again or activate clearing with hovering, holding
                         the <kbd>Ctrl</kbd> key.</p>
+                    <p>Choose the <kbd>Intensity</kbd> (<code>1</code>-<code>4</code>) before drawing to get lighter or darker days, like on the real GitHub calendar.
+                        The <kbd>Random contributions</kbd> button assigns random intensities to the active days (or to the whole calendar, if no day is active).</p>
                     <p>If you want to insert a text, that's even easier: insert your text in the textbox above, and click the <kbd>Generate data from text</kbd> button.
                         Then to preview the generating JSON click the <kbd>Toggle calendar days from data</kbd> button.</p>
 
